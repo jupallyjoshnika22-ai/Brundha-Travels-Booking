@@ -154,11 +154,11 @@ export default function Home() {
       <section className="relative pt-24 pb-32 lg:pt-36 lg:pb-40 overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/hero.png" 
-            alt="Beautiful South Indian landscape" 
-            className="w-full h-full object-cover opacity-20"
+            src="/images/temple-hero.png" 
+            alt="Magnificent South Indian Temple" 
+            className="w-full h-full object-cover opacity-40"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-background via-background/90 to-background/40"></div>
+          <div className="absolute inset-0 bg-gradient-to-r from-background via-background/85 to-background/30"></div>
           <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
         </div>
         
@@ -203,6 +203,54 @@ export default function Home() {
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="h-5 w-5 text-primary" />
                 <span>24/7 Support</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Fleet Section */}
+      <section className="py-16 bg-secondary/5">
+        <div className="container mx-auto px-4">
+          <div className="flex flex-col lg:flex-row items-center gap-10">
+            <div className="flex-1">
+              <div className="inline-flex items-center rounded-full border border-primary/20 bg-primary/10 px-3 py-1 text-sm font-medium text-primary mb-4">
+                <Navigation className="mr-2 h-4 w-4" />
+                Our Fleet
+              </div>
+              <h2 className="text-4xl font-bold font-serif text-secondary mb-4 leading-tight">
+                Travel in Comfort &amp; Style
+              </h2>
+              <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
+                We use well-maintained Ertiga MPVs — spacious, air-conditioned, and perfect for family and group tours. Our experienced drivers ensure you reach every destination safely and on time.
+              </p>
+              <ul className="space-y-3 mb-8">
+                {["Spacious 7-seater Ertiga MPV", "AC with comfortable seating", "Experienced &amp; licensed drivers", "Available for all tour packages"].map((feat) => (
+                  <li key={feat} className="flex items-center gap-3 text-secondary font-medium">
+                    <CheckCircle2 className="h-5 w-5 text-primary flex-shrink-0" />
+                    <span dangerouslySetInnerHTML={{ __html: feat }} />
+                  </li>
+                ))}
+              </ul>
+              <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground rounded-full shadow-lg shadow-primary/20">
+                <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer">
+                  <MessageCircle className="mr-2 h-5 w-5" />
+                  Book a Vehicle
+                </a>
+              </Button>
+            </div>
+            <div className="flex-1 w-full">
+              <div className="relative rounded-2xl overflow-hidden shadow-2xl">
+                <img
+                  src="/images/ertiga-car.png"
+                  alt="Ertiga MPV - Our Travel Vehicle"
+                  className="w-full h-auto object-cover"
+                  data-testid="img-ertiga-car"
+                />
+                <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-secondary/80 to-transparent p-6">
+                  <p className="text-white font-bold text-xl font-serif">Maruti Suzuki Ertiga</p>
+                  <p className="text-white/80 text-sm">7-Seater AC MPV — Our Signature Ride</p>
+                </div>
               </div>
             </div>
           </div>
