@@ -10,55 +10,55 @@ title = "vibrant south indian travel scene"
 id = "66j30HWo9s3TwmFqdPHMC"
 uri = "file://artifacts/brundha-travels/public/images/yadagirigutta.png"
 type = "image"
-title = "south indian temple architecture"
+title = "generated_image"
 
 [[generated]]
 id = "AeaGoHw3ys-2fCBuS2XaA"
 uri = "file://artifacts/brundha-travels/public/images/goa.png"
 type = "image"
-title = "serene goa beach with palms"
+title = "generated_image"
 
 [[generated]]
 id = "luQqPzaIPDVSlxBPHdd1j"
 uri = "file://artifacts/brundha-travels/public/images/kerala.png"
 type = "image"
-title = "lush kerala backwaters houseboat"
+title = "generated_image"
 
 [[generated]]
 id = "Os6VbnP0pbl6aZQH-Dxog"
 uri = "file://artifacts/brundha-travels/public/images/karnataka.png"
 type = "image"
-title = "grand mysore palace architecture"
+title = "generated_image"
 
 [[generated]]
 id = "AzxHwFsi26pitOwvpBU8x"
 uri = "file://artifacts/brundha-travels/public/images/tirupathi.png"
 type = "image"
-title = "grand spiritual temple complex"
+title = "generated_image"
 
 [[generated]]
 id = "5aubAZJV_4wxKIoRAbHlF"
 uri = "file://artifacts/brundha-travels/public/images/delhi.png"
 type = "image"
-title = "historical monument in delhi"
+title = "generated_image"
 
 [[generated]]
 id = "ro_Q2OGNXkjfBS4hV6bp4"
 uri = "file://artifacts/brundha-travels/public/images/tamilnadu.png"
 type = "image"
-title = "beautiful ooty hill station"
+title = "generated_image"
 
 [[generated]]
 id = "pSyjS0IN_MRAH92VIe0Xl"
 uri = "file://artifacts/brundha-travels/public/images/shirdi.png"
 type = "image"
-title = "peaceful indian pilgrimage site"
+title = "generated_image"
 
 [[generated]]
 id = "3f2UOeX3gSn_si0inR4T5"
 uri = "file://artifacts/brundha-travels/public/images/mumbai.png"
 type = "image"
-title = "mumbai marine drive skyline"
+title = "generated_image"
 
 [[generated]]
 id = "9JWip8RilfMIomM_Y9-BU"
@@ -69,6 +69,12 @@ title = "generated_image"
 [[generated]]
 id = "KxKbEVDeL4u6mKQPiFfhP"
 uri = "file://artifacts/brundha-travels/public/images/ertiga-car.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "8Pvs8IEhTdPLQSMK6FKyF"
+uri = "file://artifacts/brundha-travels/public/images/vizag.png"
 type = "image"
 title = "generated_image"
 
