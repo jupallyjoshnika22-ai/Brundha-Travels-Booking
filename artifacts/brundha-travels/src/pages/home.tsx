@@ -256,7 +256,7 @@ export default function Home() {
             <div className="flex-1 w-full">
               <div className="relative rounded-2xl overflow-hidden shadow-2xl">
                 <img
-                  src="/images/ertiga-car.png"
+                  src="/images/ertiga-car.avif"
                   alt="Ertiga MPV - Our Travel Vehicle"
                   className="w-full h-auto object-cover"
                   data-testid="img-ertiga-car"
