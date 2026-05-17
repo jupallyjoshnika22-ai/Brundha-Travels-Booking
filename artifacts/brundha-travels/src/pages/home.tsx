@@ -1,6 +1,36 @@
+import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { PhoneCall, MessageCircle, MapPin, Calendar, CheckCircle2, Navigation, Star, ArrowRight } from "lucide-react";
+
+function TypingText({ text, className }: { text: string; className?: string }) {
+  const [displayed, setDisplayed] = useState("");
+  const [done, setDone] = useState(false);
+
+  useEffect(() => {
+    setDisplayed("");
+    setDone(false);
+    let i = 0;
+    const interval = setInterval(() => {
+      i++;
+      setDisplayed(text.slice(0, i));
+      if (i >= text.length) {
+        clearInterval(interval);
+        setDone(true);
+      }
+    }, 80);
+    return () => clearInterval(interval);
+  }, [text]);
+
+  return (
+    <span className={className}>
+      {displayed}
+      {!done && (
+        <span className="inline-block w-[3px] h-[0.85em] ml-1 align-middle bg-primary animate-pulse rounded-sm" />
+      )}
+    </span>
+  );
+}
 
 const WHATSAPP_LINK = "https://wa.me/919014794987?text=Hi%20Brundha%20Travels%2C%20I%20want%20to%20book%20a%20trip!";
 const PHONE_NUMBER = "9014794987";
@@ -134,13 +164,16 @@ export default function Home() {
         
         <div className="container relative z-10 mx-auto px-4">
           <div className="max-w-3xl">
+            <h1 className="text-6xl lg:text-8xl xl:text-9xl font-bold font-serif text-secondary leading-none mb-6 tracking-tight">
+              <TypingText text="Brundha Travels" />
+            </h1>
             <div className="inline-flex items-center rounded-full border border-primary/20 bg-primary/10 px-3 py-1 text-sm font-medium text-primary mb-6">
               <Star className="mr-2 h-4 w-4 fill-primary" />
               Hyderabad's Most Trusted Travel Partner
             </div>
-            <h1 className="text-5xl lg:text-7xl font-bold font-serif text-secondary leading-tight mb-6">
+            <p className="text-3xl lg:text-4xl font-semibold font-serif text-secondary leading-tight mb-6">
               Journeys Crafted with <span className="text-primary italic">Warmth</span> & Care.
-            </h1>
+            </p>
             <p className="text-xl text-muted-foreground mb-10 max-w-2xl leading-relaxed">
               Experience the joy of travel without the stress of planning. From serene backwaters to divine pilgrimages, we arrange every detail so you can focus on the memories.
             </p>
