@@ -36,6 +36,10 @@ const WHATSAPP_LINK = "https://wa.me/919014794987?text=Hi%20Brundha%20Travels%2C
 const PHONE_NUMBER = "9014794987";
 const PHONE_LINK = `tel:${PHONE_NUMBER}`;
 
+function waLink(msg: string) {
+  return `https://wa.me/919014794987?text=${encodeURIComponent(msg)}`;
+}
+
 const PACKAGES = [
   {
     id: "yadagiri-gutta",
@@ -43,7 +47,8 @@ const PACKAGES = [
     type: "Pilgrimage",
     tagline: "1 Day Temple Tour",
     image: "/images/yadagirigutta.png",
-    description: "Experience divine blessings at the abode of Lord Narasimha Swamy."
+    description: "Experience divine blessings at the abode of Lord Narasimha Swamy.",
+    whatsapp: waLink("Hi Brundha Travels, I want to book a trip to Yadagiri Gutta. Please share the package details.")
   },
   {
     id: "goa",
@@ -51,7 +56,8 @@ const PACKAGES = [
     type: "Beach & Nightlife",
     tagline: "3 Days / 2 Nights",
     image: "/images/goa.png",
-    description: "Sun, sand, and unforgettable memories on the beaches of Goa."
+    description: "Sun, sand, and unforgettable memories on the beaches of Goa.",
+    whatsapp: waLink("Hi Brundha Travels, I want to book a trip to Goa. Please share the package details.")
   },
   {
     id: "kerala",
@@ -59,7 +65,8 @@ const PACKAGES = [
     type: "Backwaters & Nature",
     tagline: "4 Days / 3 Nights",
     image: "/images/kerala.png",
-    description: "Tranquil backwaters, lush green landscapes, and true serenity."
+    description: "Tranquil backwaters, lush green landscapes, and true serenity.",
+    whatsapp: waLink("Hi Brundha Travels, I want to book a trip to Kerala. Please share the package details.")
   },
   {
     id: "karnataka",
@@ -67,7 +74,8 @@ const PACKAGES = [
     type: "Heritage & Nature",
     tagline: "5 Days / 4 Nights",
     image: "/images/karnataka.png",
-    description: "Explore the royal Mysore Palace, majestic Hampi, and lush Coorg."
+    description: "Explore the royal Mysore Palace, majestic Hampi, and lush Coorg.",
+    whatsapp: waLink("Hi Brundha Travels, I want to book a trip to Karnataka. Please share the package details.")
   },
   {
     id: "tirupathi",
@@ -75,7 +83,8 @@ const PACKAGES = [
     type: "Pilgrimage",
     tagline: "2 Days / 1 Night",
     image: "/images/tirupathi.png",
-    description: "A profound spiritual journey to seek the blessings of Lord Venkateswara."
+    description: "A profound spiritual journey to seek the blessings of Lord Venkateswara.",
+    whatsapp: waLink("Hi Brundha Travels, I want to book a trip to Tirupathi. Please share the package details.")
   },
   {
     id: "delhi",
@@ -83,7 +92,8 @@ const PACKAGES = [
     type: "Heritage",
     tagline: "4 Days / 3 Nights",
     image: "/images/delhi.png",
-    description: "Walk through the corridors of history and grand monuments."
+    description: "Walk through the corridors of history and grand monuments.",
+    whatsapp: waLink("Hi Brundha Travels, I want to book a trip to Delhi. Please share the package details.")
   },
   {
     id: "tamil-nadu",
@@ -91,7 +101,8 @@ const PACKAGES = [
     type: "Temples & Hills",
     tagline: "5 Days / 4 Nights",
     image: "/images/tamilnadu.png",
-    description: "Marvelous temples of Chennai to the misty hills of Ooty."
+    description: "Marvelous temples of Chennai to the misty hills of Ooty.",
+    whatsapp: waLink("Hi Brundha Travels, I want to book a trip to Tamil Nadu. Please share the package details.")
   },
   {
     id: "shirdi",
@@ -99,7 +110,8 @@ const PACKAGES = [
     type: "Pilgrimage",
     tagline: "3 Days / 2 Nights",
     image: "/images/shirdi.png",
-    description: "Find peace and solace at the holy shrine of Sai Baba."
+    description: "Find peace and solace at the holy shrine of Sai Baba.",
+    whatsapp: waLink("Hi Brundha Travels, I want to book a trip to Shirdi. Please share the package details.")
   },
   {
     id: "mumbai",
@@ -107,7 +119,8 @@ const PACKAGES = [
     type: "City Exploration",
     tagline: "3 Days / 2 Nights",
     image: "/images/mumbai.png",
-    description: "The city of dreams, Marine Drive, and vibrant culture."
+    description: "The city of dreams, Marine Drive, and vibrant culture.",
+    whatsapp: waLink("Hi Brundha Travels, I want to book a trip to Mumbai. Please share the package details.")
   },
   {
     id: "vizag",
@@ -115,7 +128,8 @@ const PACKAGES = [
     type: "Beach & Nature",
     tagline: "3 Days / 2 Nights",
     image: "/images/vizag.png",
-    description: "Pristine beaches, rolling hills, and the beauty of Araku Valley."
+    description: "Pristine beaches, rolling hills, and the beauty of Araku Valley.",
+    whatsapp: waLink("Hi Brundha Travels, I want to book a trip to Vizag. Please share the package details.")
   }
 ];
 
@@ -298,9 +312,9 @@ export default function Home() {
                 </CardContent>
                 <CardFooter className="px-6 pb-6 pt-0">
                   <Button asChild className="w-full bg-secondary hover:bg-secondary/90 text-secondary-foreground rounded-xl">
-                    <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer">
+                    <a href={pkg.whatsapp} target="_blank" rel="noopener noreferrer" data-testid={`btn-book-${pkg.id}`}>
                       <MessageCircle className="mr-2 h-4 w-4" />
-                      Book Package
+                      Book {pkg.title} Package
                     </a>
                   </Button>
                 </CardFooter>
