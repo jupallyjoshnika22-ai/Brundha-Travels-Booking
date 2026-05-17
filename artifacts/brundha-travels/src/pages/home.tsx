@@ -156,10 +156,10 @@ export default function Home() {
           <img 
             src="/images/temple-hero.png" 
             alt="Magnificent South Indian Temple" 
-            className="w-full h-full object-cover opacity-40"
+            className="w-full h-full object-cover opacity-80"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-background via-background/85 to-background/30"></div>
-          <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+          <div className="absolute inset-0 bg-gradient-to-r from-background/90 via-background/60 to-transparent"></div>
+          <div className="absolute inset-0 bg-gradient-to-t from-background/70 via-transparent to-transparent"></div>
         </div>
         
         <div className="container relative z-10 mx-auto px-4">
