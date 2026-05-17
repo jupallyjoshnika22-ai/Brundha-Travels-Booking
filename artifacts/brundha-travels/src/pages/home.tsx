@@ -314,7 +314,7 @@ export default function Home() {
                   <Button asChild className="w-full bg-secondary hover:bg-secondary/90 text-secondary-foreground rounded-xl">
                     <a href={pkg.whatsapp} target="_blank" rel="noopener noreferrer" data-testid={`btn-book-${pkg.id}`}>
                       <MessageCircle className="mr-2 h-4 w-4" />
-                      Book {pkg.title} Package
+                      Book a Package
                     </a>
                   </Button>
                 </CardFooter>
