@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Brundha Travels and Places"
+version = "1.0.0"
+id = "artifacts/brundha-travels"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22299
+
+[services.development]
+run = "pnpm --filter @workspace/brundha-travels run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/brundha-travels", "run", "build" ]
+publicDir = "artifacts/brundha-travels/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22299"
+BASE_PATH = "/"

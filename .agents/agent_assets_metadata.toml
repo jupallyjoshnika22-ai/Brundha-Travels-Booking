@@ -1,0 +1,73 @@
+uploads = []
+
+[[generated]]
+id = "hKJorWRx5bZaTff7zb7TZ"
+uri = "file://artifacts/brundha-travels/public/images/hero.png"
+type = "image"
+title = "vibrant south indian travel scene"
+
+[[generated]]
+id = "66j30HWo9s3TwmFqdPHMC"
+uri = "file://artifacts/brundha-travels/public/images/yadagirigutta.png"
+type = "image"
+title = "south indian temple architecture"
+
+[[generated]]
+id = "AeaGoHw3ys-2fCBuS2XaA"
+uri = "file://artifacts/brundha-travels/public/images/goa.png"
+type = "image"
+title = "serene goa beach with palms"
+
+[[generated]]
+id = "luQqPzaIPDVSlxBPHdd1j"
+uri = "file://artifacts/brundha-travels/public/images/kerala.png"
+type = "image"
+title = "lush kerala backwaters houseboat"
+
+[[generated]]
+id = "Os6VbnP0pbl6aZQH-Dxog"
+uri = "file://artifacts/brundha-travels/public/images/karnataka.png"
+type = "image"
+title = "grand mysore palace architecture"
+
+[[generated]]
+id = "AzxHwFsi26pitOwvpBU8x"
+uri = "file://artifacts/brundha-travels/public/images/tirupathi.png"
+type = "image"
+title = "grand spiritual temple complex"
+
+[[generated]]
+id = "5aubAZJV_4wxKIoRAbHlF"
+uri = "file://artifacts/brundha-travels/public/images/delhi.png"
+type = "image"
+title = "historical monument in delhi"
+
+[[generated]]
+id = "ro_Q2OGNXkjfBS4hV6bp4"
+uri = "file://artifacts/brundha-travels/public/images/tamilnadu.png"
+type = "image"
+title = "beautiful ooty hill station"
+
+[[generated]]
+id = "pSyjS0IN_MRAH92VIe0Xl"
+uri = "file://artifacts/brundha-travels/public/images/shirdi.png"
+type = "image"
+title = "peaceful indian pilgrimage site"
+
+[[generated]]
+id = "3f2UOeX3gSn_si0inR4T5"
+uri = "file://artifacts/brundha-travels/public/images/mumbai.png"
+type = "image"
+title = "mumbai marine drive skyline"
+
+[[outputs]]
+id = "3oIEUsDpR-T8oIxB_titw"
+uri = "file://artifacts/brundha-travels/public/images/vizag.png"
+type = "image"
+title = "vizag beach ocean landscape"
+
+[[outputs]]
+id = "Dlk8r1Svpdn_oyhxIQw1o"
+uri = "file://artifacts/brundha-travels/public/images/about.png"
+type = "image"
+title = "warm traditional indian hospitality with guests"
